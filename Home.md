@@ -1,5 +1,15 @@
-# 发布计划：
 
-[4.0.15](https://github.com/alibaba/BizCharts/wiki/feature-4.0.15-%E8%AE%A1%E5%88%92%E5%8F%91%E5%B8%83%E6%97%B6%E9%97%B4%EF%BC%9A-11.16)
+# 发布计划
+> 因双十一期间不做正式发布，发布计划延后到11.16
 
-[4.1.0](https://github.com/alibaba/BizCharts/wiki/featrue---4.1.0-%E8%AE%A1%E5%88%92%E5%8F%91%E5%B8%83%E6%97%B6%E9%97%B4%EF%BC%9A%E5%BE%85%E5%AE%9A)
+## 依赖升级 
+@antv/g2@4.0.15 @antv/g2Plot@1.1.28
+
+## fixed:
+修复 translate 平移失效。
+修复 slider 初始化start和end失效问题。
+修复 Tooltip 由于自定义tooltip更新数据重渲染过程触发的默认tooltip没有销毁，表现为偶现两个tooltip。
+
+## 风险：
+ 4.0.14 & 4.0.15两个版本依赖的g2版本中Axis轴事件失效。 4.0.13 如果使用到了坐标轴事件的亲，请暂时锁定版本。非常抱歉带来的不便。已经与g2团队一起修复，在4.1.0的版本中修复此问题。
+
