@@ -9,12 +9,12 @@
 - @antv/g2Plot@1.1.28
 
 ### featrue
-- 大量数据下数据对比开关，用户可自己控制不进行图表配置项对比。新增属性 notCompareData
+- 大量数据下数据对比开关，用户可自己控制不进行图表配置项对比，新增属性 notCompareData。
 
 ### fixed:
-- 修复 translate 平移失效。
-- 修复 slider 初始化start和end失效问题。
-- 修复 Tooltip 由于自定义tooltip更新数据重渲染过程触发的默认tooltip没有销毁，表现为偶现两个tooltip。
+- 修复 <Group /> translate 平移失效。
+- 修复 slider 初始化start和end失效问题。 #1269
+- 修复 Tooltip 由于自定义tooltip更新数据重渲染过程触发的默认tooltip没有销毁，表现为偶现两个tooltip。#1267
 - 修复 Tooltip triggerOn 优先级应该该与lock 逻辑。
 - scale 发生变化不重建图表，转场重渲染，表现为scale改变有默认图形切换过程而非现在直接更新。
 
